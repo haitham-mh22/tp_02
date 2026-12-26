@@ -1,0 +1,19 @@
+/* 1. Descendant : tous les p dans .box */
+.box p {
+    color: #0000FF;
+}
+
+/* 2. Enfant direct : li directs du premier ul */
+.container > ul > li {
+    background-color: #D3D3D3;
+}
+
+/* 3. Voisin direct : premier span après un p dans .box */
+.box p + span {
+    color: #FF0000;
+}
+
+/* 4. Voisins généraux : tous les span après .fin */
+.fin ~ span {
+    color: #FFA500;
+}

@@ -1,0 +1,13 @@
+
+hr ~ p {
+    color: orange;
+}
+
+h3 ~ span {
+    background-color: yellow;
+}
+
+
+ul ~ p {
+    font-style: italic;
+}

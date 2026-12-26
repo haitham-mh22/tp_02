@@ -1,0 +1,19 @@
+article p {
+    text-align: justify;
+    color: darkgray;
+}
+
+article a {
+    color: green;
+}
+
+section td,
+section th {
+    padding: 10px;
+    border: 1px solid black;
+}
+
+
+aside b {
+    color: red;
+}
