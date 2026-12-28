@@ -1,18 +1,14 @@
-
 .menu > li {
     color: blue;
 }
-
 
 .menu > li {
     border: 1px solid blue;
 }
 
-
 .info > p {
     background-color: yellow;
 }
-
 
 .info div p {
     background-color: white;
